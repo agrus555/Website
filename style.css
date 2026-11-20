@@ -1,3 +1,4 @@
+/* Navigation */
 nav.navigation {
     display: block;
     text-align: center;
@@ -13,13 +14,102 @@ nav.navigation:hover {
     transition: 0.5s ease;
 }
 
-a.hover {
-    color: #474a6d;
-    transition: 0.2s ease;
+#navigation-header {
+    text-align: left;
 }
 
-a.link {
+a:link {
     color: #808080;
     text-decoration: none;
     transition: 0.2s ease;
 }
+
+
+a { 
+    color: inherit; 
+    text-decoration: none; 
+}
+    
+a:hover { 
+    color: #F2B544;
+    transition: 0.2s ease;
+}
+
+/* General Styles */
+body {
+    margin: 0;
+    background-color: #14231C;
+    color: #F3EFE4;
+    font-family: "Inter", sans-serif;
+}
+
+
+
+h1, h2, h3, .logo { 
+    font-family: "Space Grotesk"; 
+}
+
+
+
+.eyebrow { 
+    color: #F2B544; 
+    text-transform: uppercase; 
+}
+
+h1 { 
+    font-size: 72px; 
+    margin: 16px 0 32px; 
+}
+
+/* Hero Section Styles */
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 80px 64px;
+}
+
+.hero-image { 
+    border: 3px solid #6d8479;
+    border-radius: 3px;
+}
+
+/* Button Styles (text color fix)*/
+.button {
+  display: inline-block;
+  background: #F2B544;
+  color: #14231C;
+  padding: 14px 32px;
+}
+
+
+/* About & Events Section Styles */
+.about p { 
+    font-size: 22px; 
+    color: #D9D4C4; 
+}
+
+#eyebrow-events { 
+    color: #F2B544;
+    text-transform: uppercase; 
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.about, .events {
+  padding: 64px;
+  border-top: 1px solid #2F4A3D;
+}
+
+
+.events { 
+    display: flex; 
+    gap: 32px; 
+}
+
+.card { 
+    height: 240px; 
+    margin-bottom: 12px;
+}
+

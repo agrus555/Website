@@ -4,13 +4,59 @@
         <title>Home</title>
         <meta charset='utf-8'>
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
 
         <header>
-            <h1>Welcome to Jagrus Creativity Festival</h1>
+            <nav class="navigation" id="navigation-header">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="info.html">Information</a></li>
+                </ul>
+            </nav>
+            <section class="hero">
+                <div>
+                    <p class="eyebrow">15-17 August . Killarney</p>
+                    <h1>Jagrus Creativity Festival</h1>
+                    <a class="button" href="schedule.html">View the programme</a>
+                </div>
+                <div class="hero-image">
+                    <img width="700" height="440" src="images/hero.jpg" alt="Festival image">
+                </div>
+            </section>
         </header>
+
+        <main>
+            <section class="about">
+                <h2>About the Festival</h2>
+                <p>The Jagrus Creativity Festival is a celebration of art, music, and innovation. Join us for three days of inspiring performances, workshops, and exhibitions that showcase the talents of artists from around the world.</p>
+            </section>
+
+            <section class="events">
+                <h2 id="eyebrow-events">Featured Events:</h2>
+                    <div>
+                        <img class="card" src="images/event-1.jpg" alt="Event 1">
+                        <h3>Art Exhibition</h3>
+                        <p>15/08/2027 . Place A</p>
+                    </div>
+                    <div>
+                        <img class="card" src="images/event-2.jpg" alt="Event 2">
+                        <h3>Workshop</h3>
+                        <p>16/08/2027 . Place B</p>
+                    </div>
+                    <div>
+                        <img class="card" src="images/event-3.jpg" alt="Event 3">
+                        <h3>Music Performance</h3>
+                        <p>17/08/2027 . Place C</p>
+                    </div>
+            </section>
+        </main>
 
         <footer>
             <nav class="navigation">
@@ -21,7 +67,7 @@
                     <li><a href="info.html">Information</a></li>
                 </ul>
             </nav>
-            <p>&copy; 2024 Jagrus Creativity Festival. All rights reserved.</p>
+            <p>&copy; 2027 Jagrus Creativity Festival. All rights reserved.</p>
         </footer>
     </body>
 </html>
