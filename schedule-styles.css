@@ -1,0 +1,74 @@
+/* Navigation */
+.navigation a.active {
+    color: #F2B544;
+}
+
+/* Page Intro */
+.page-intro {
+    padding: 60px 64px 30px;
+}
+.page-intro p:not(.eyebrow) {
+    font-size: 22px;
+    color: #D9D4C4;
+    margin-bottom: 24px;
+}
+.page-intro h1 {
+    margin-bottom: 16px;
+}
+
+
+/* Schedule */
+.day-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.schedule-day {
+    padding: 48px 64px;
+    border-top: 1px solid #2F4A3D;
+}
+
+.schedule-day h2 {
+    color: #F2B544;
+    text-transform: uppercase;
+    margin: 24px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+caption {
+    color: #D9D4C4;
+    padding-bottom: 14px;
+    font-size: 14px;
+}
+
+th, td {
+    text-align: left;
+    padding: 14px 16px;
+    border-bottom: 1px solid #2F4A3D;
+}
+
+th {
+    font-family: "Space Grotesk";
+    color: #14231C;
+    background: #F2B544;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background-color: #1d3329;
+}
+
+/* Footer */
+footer {
+    padding: 30px 60px;
+    text-align: center;
+}
