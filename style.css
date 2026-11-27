@@ -10,7 +10,7 @@ nav.navigation {
 
 .navigation li {
     display: inline-block;
-    margin: 5px 20px;
+    margin: 0.3rem 1.25rem;
 }
 
 nav.navigation:hover {
@@ -89,8 +89,8 @@ h1, h2, h3, .logo {
 }
 
 h1 { 
-    font-size: 72px; 
-    margin: 16px 0 32px; 
+    font-size: 4.5rem; 
+    margin: 1rem 0 2rem; 
 }
 
 /* Hero Section Styles */
@@ -98,49 +98,49 @@ h1 {
 .hero {
   display: flex;
   align-items: center;
-  gap: 48px;
-  padding: 80px 64px;
+  gap: 3rem;
+  padding: 5rem 4rem;
 }
 
 .hero-image { 
-    border: 3px solid #6d8479;
-    border-radius: 3px;
+    border: 0.2rem solid #6d8479;
+    border-radius: 0.2rem;
 }
 
 /* Button Styles (text color fix)*/
 .button {
   display: inline-block;
   background: #F2B544;
-  padding: 14px 32px;
+  padding: 1rem 2rem;
 }
 
 
 /* About & Events Section Styles */
 .about p { 
-    font-size: 22px; 
+    font-size: 1.3rem; 
     color: #D9D4C4; 
 }
 
 #eyebrow-events { 
     color: #F2B544;
     text-transform: uppercase; 
-    margin-bottom: 32px;
+    margin-bottom: 2rem;
     text-align: center;
 }
 
 .about, .events {
-  padding: 64px;
-  border-top: 1px solid #2F4A3D;
+  padding: 4rem;
+  border-top: 0.06rem solid #2F4A3D;
 }
 
 
 .events { 
     display: flex; 
-    gap: 32px; 
+    gap: 2rem; 
 }
 
 .card { 
-    height: 240px; 
-    margin-bottom: 12px;
+    height: 15rem; 
+    margin-bottom: 0.8rem;
 }
 
