@@ -1,4 +1,8 @@
 /* Navigation */
+.navigation a.active {
+    color: #F2B544;
+}
+
 nav.navigation {
     display: block;
     text-align: center;
@@ -18,10 +22,18 @@ nav.navigation:hover {
     text-align: left;
 }
 
+
+
+/* a styles */
 a:link {
     color: #808080;
     text-decoration: none;
     transition: 0.2s ease;
+}
+
+a { 
+    color: inherit; 
+    text-decoration: none; 
 }
 
 
@@ -33,6 +45,24 @@ a {
 a:hover { 
     color: #F2B544;
     transition: 0.2s ease;
+}
+
+
+
+/* Button Styles */
+.button:link {
+    color: #000000;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.button:hover { 
+    color: #f3e8d2;
+    transition: 0.2s ease;
+}
+
+.button {
+    color: #000000;
 }
 
 /* General Styles */
@@ -79,7 +109,6 @@ h1 {
 .button {
   display: inline-block;
   background: #F2B544;
-  color: #14231C;
   padding: 14px 32px;
 }
 

@@ -1,9 +1,4 @@
-/* Navigation */
-.navigation a.active {
-    color: #F2B544;
-}
-
-/* Page Intro */
+/* Page */
 .page-intro {
     padding: 60px 64px 30px;
 }
@@ -70,5 +65,4 @@ tbody tr:hover {
 /* Footer */
 footer {
     padding: 30px 60px;
-    text-align: center;
 }
