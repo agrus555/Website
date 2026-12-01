@@ -1,0 +1,45 @@
+.events {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.events h2 {
+    flex-basis: 100%;
+    text-align: center;
+}
+
+.events div {
+    text-align: center;
+}
+
+.eyebrow-page {
+    color: #F2B544;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.card-events-1 { 
+    height: 25rem; 
+    margin-bottom: 2rem;
+}
+
+.card-events-2 { 
+    height: 20rem; 
+    margin-bottom: 1.6rem;
+}
+
+#text-categories {
+    font-size: 1.3rem;
+    color: #D9D4C4;
+    margin-top: 1rem;
+    padding: 0 15rem;
+}
+
+#categories {
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
