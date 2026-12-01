@@ -1,0 +1,41 @@
+#eyebrow-page { 
+    color: #F2B544;
+    text-transform: uppercase; 
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+#venue { 
+    font-size: 1.15rem; 
+    color: #D9D4C4; 
+    margin-top: 1rem;
+    padding: 0 10rem;
+}
+
+#tickets { 
+    font-size: 1.15rem; 
+    color: #D9D4C4; 
+    margin-top: 1rem;
+    padding: 0 10rem;
+}
+
+#rules { 
+    font-size: 1.15rem; 
+    color: #D9D4C4; 
+    margin-top: 1rem;
+    padding: 0 10rem;
+}
+
+#faq { 
+    font-size: 1.15rem; 
+    color: #D9D4C4; 
+    margin-top: 1rem;
+    padding: 0 10rem;
+}
+
+#contact { 
+    font-size: 1.15rem; 
+    color: #D9D4C4; 
+    margin-top: 1rem;
+    padding: 0 10rem;
+}
