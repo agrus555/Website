@@ -1,9 +1,51 @@
-#eyebrow-page { 
+/* Link: https://agrus555.github.io/Website/ */
+
+.info-row {
+    display: flex;
+    gap: 2rem;
+}
+
+.info-row section {
+    flex: 1;
+}
+
+th, td {
+    border: 0.06rem solid #2F4A3D;
+    text-align: left;
+    padding: 0.875rem;
+}
+
+th {
+    color: #F2B544;
+}
+
+input, select {
+    background-color: #142F1C;
+    color: #F2B544;
+    border: 0.06rem solid #2F4A3D;
+    padding: 0.875rem;
+    font-family: "Inter", sans-serif;
+}
+
+
+
+button {
+    background-color: #F2B544;
+    color: #142F1C;
+    border: none;
+    padding: 0.875rem 1.75rem;
+    font-family: "Inter", sans-serif;
+    cursor: pointer;
+}
+
+#eyebrow-page {
     color: #F2B544;
     text-transform: uppercase; 
     margin-bottom: 2rem;
     text-align: center;
 }
+
+
 
 #venue { 
     font-size: 1.15rem; 
@@ -12,18 +54,19 @@
     padding: 0 10rem;
 }
 
-#tickets { 
+#tickets {
     font-size: 1.15rem; 
     color: #D9D4C4; 
     margin-top: 1rem;
     padding: 0 10rem;
 }
 
-#rules { 
+#rules {
     font-size: 1.15rem; 
     color: #D9D4C4; 
     margin-top: 1rem;
     padding: 0 10rem;
+    border-top: 0.06rem solid #2F4A3D;
 }
 
 #faq { 
@@ -31,9 +74,27 @@
     color: #D9D4C4; 
     margin-top: 1rem;
     padding: 0 10rem;
+    padding-top: 2rem;
 }
 
 #contact { 
+    font-size: 1.15rem; 
+    color: #D9D4C4; 
+    margin-top: 1rem;
+    padding: 0 20rem;
+    border-top: 0.06rem solid #2F4A3D;
+    padding-top: 2rem;
+}
+
+#ticket-form {
+    font-size: 1.15rem; 
+    color: #D9D4C4; 
+    margin-top: 1rem;
+    padding: 0 10rem;
+    padding-top: 2rem;
+}
+
+#sitemap {
     font-size: 1.15rem; 
     color: #D9D4C4; 
     margin-top: 1rem;

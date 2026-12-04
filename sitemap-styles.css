@@ -1,0 +1,13 @@
+ul {
+    padding-left: 7rem;
+    padding-bottom: 2rem;
+}
+
+li {
+    font-size: 1.5rem;
+}
+
+main {
+    border-top: 0.5rem solid #2F4A3D;
+    border-bottom: 0.5rem solid #2F4A3D;
+}

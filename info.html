@@ -20,52 +20,93 @@
                     <li><a href="info.html" class="active">Information</a></li>
                 </ul>
             </nav>
+            <h1 class="eyebrow-page">Venue & Information</h1>
         </header>
 
         <main>
-            <section id="venue">
-                <h2 class="eyebrow-page">Venue:</h2>
-                <p>Venue text description: Error 404.</p>
+            <section id="venue" class="info-row">
+                <h2 class="eyebrow-page"><span style="color: #F2B544;">Venue</span>:</h2>
+                <h3>Festival location:</h3>
+                <p>Killarney, Co Kerry, Ireland</p>
+                <h3>Address:</h3>
+                <p>V42 T228</p>
             </section>
 
-            <section id="tickets">
-                <h2 class="eyebrow-page">Tickets:</h2>
+            <section id="tickets" class="info-row">
+                <h2 class="eyebrow-page"><span style="color: #F2B544;">Tickets</span>:</h2>
                 <table>
                     <tr>
-                        <th>1</th>
-                        <th>2</th>
-                        <th>3</th>
+                        <th>Ticket</th>
+                        <th>Price</th>
+                        <th>Includes</th>
                     </tr>
                     <tr>
-                        <td>1</td>
-                        <td>2</td>
-                        <td>3</td>
+                        <td>General Admission</td>
+                        <td>25&euro;</td>
+                        <td>All activities, 3 days</td>
                     </tr>
                     <tr>
-                        <td>1</td>
-                        <td>2</td>
-                        <td>3</td>
+                        <td>VIP</td>
+                        <td>70&euro;</td>
+                        <td>All activities, Priority seats, 3 days</td>
                     </tr>
                 </table>
-                <p>Ticket information table: Error 404.</p>
+                <h3>How to Get Tickets</h3>
+                <p>Fill in the form at the bottom of this page.</p>
             </section>
 
             <section id="rules">
-                <h2 class="eyebrow-page">Rules:</h2>
-                <p>Rules information: Error 404.</p>
+                <h2 class="eyebrow-page"><span style="color: #F2B544;">Rules</span>:</h2>
+                <ul>
+                    <li>Opening times: 10:00-20:00, 15-17 August</li>
+                    <li>What visitors can bring: small bags, cameras for personal use, sketchbooks, enthusiasm</li>
+                    <li>Festival rules: respect the artists and other visitors, no littering</li>
+                </ul>
             </section>
 
             <section id="faq">
-                <h2 class="eyebrow-page">FAQ:</h2>
-                <p>FAQ information: Error 404.</p>
+                <h2 class="eyebrow-page"><span style="color: #F2B544;">FAQ</span>:</h2>
+                <p><strong>Q: Can I bring my pet to the festival?</strong><br>
+                    A: No, pets are not allowed at the festival.</p>
+                <p><strong>Q: What happens if it rains during the festival?</strong><br>
+                    A: Most things will proceed as scheduled, except for those outdoor programs that may have to be rescheduled due to the weather conditions.</p>
+                <p><strong>Q: Is this festival appropriate for kids?</strong><br>
+                    A:  Yes, the festival is well suited for visitors of various ages, although some activities may have certain age restrictions.</p>
+                <p><strong>Q: Am I allowed to volunteer during the festival?</strong><br>
+                    A: Yes. Volunteering is possible for those willing to help out with the festival.</p>
             </section>
 
             <section id="contact">
-                <h2 class="eyebrow-page">Contact:</h2>
+                <h2 class="eyebrow-page"><span style="color: #F2B544;">Contact</span>:</h2>
                 <a href="mailto:bobrik@gmail.com" id="Email">Email</a>
                 <a href="https://unsplash.com/" id="External-link-1">More about us 1</a>
                 <a href="https://en.wikipedia.org/wiki/Main_Page" id="External-link-2">More about us 2</a>
-                <p>Contact information: Error 404.</p>
+            </section>
+
+            <section id="sitemap">
+                <h2 class="eyebrow-page"><span style="color: #F2B544;">Sitemap</span>:</h2>
+                <a href="sitemap.html">Home</a>
+            </section> 
+
+            <section id="ticket-form">
+                <h2 class="eyebrow-page">Ticket buying form</h2>
+
+                <form action="main.php" method="post">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required><br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <label for="ticket-type">Ticket Type:</label>
+                    <select id="ticket-type" name="ticket-type" required>
+                        <option value="">Select a ticket type</option>
+                        <option value="general">General Admission - 25&euro;</option>
+                        <option value="vip">VIP - 70&euro;</option>
+                    </select><br><br>
+
+                    <input type="submit" value="Submit">
+                </form>
             </section>
         </main>
 

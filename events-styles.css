@@ -1,7 +1,14 @@
+/* Link: https://agrus555.github.io/Website/ */
+
 .events {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-evenly;
+}
+
+.events h1 {
+    flex-basis: 100%;
+    text-align: center;
 }
 
 .events h2 {
@@ -40,5 +47,22 @@
 #categories {
     justify-content: center;
     gap: 2rem;
+    margin-top: 2rem;
+    border-top: 0.06rem solid #2F4A3D;
+}
+
+#text-categories > ul > li > ul > li {
+    list-style: "\2013\20";
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.7rem;
+    color: #D9D4C4;
+}
+
+#text-categories > ul {
+    margin-top: 2rem;
+    list-style: "\2023\20";
+}
+
+#text-categories > ul > li {
     margin-top: 2rem;
 }
